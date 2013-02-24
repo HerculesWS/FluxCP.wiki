@@ -38,9 +38,9 @@ https://github.com/missxantara/fluxcp-ra/archive/master.zip
 * (Optional) Apache/mod_rewrite for using the "Clean URLs" feature
 
 ## Links
-GIT Repository: https://github.com/missxantara/fluxcp-rA
-SVN Repository: http://fluxcp-rA.googlecode.com
-Downloads: https://github.com/missxantara/fluxcp-rA/downloads
-Bug/Suggestion Reports: https://github.com/missxantara/fluxcp-rA/issues
-Wiki: https://github.com/missxantara/fluxcp-rA/wiki
-rAthena Thread: http://rathena.org/board/topic/79203-xantaras-fluxcp/
+* GIT Repository: https://github.com/missxantara/fluxcp-rA
+* SVN Repository: http://fluxcp-rA.googlecode.com
+* Downloads: https://github.com/missxantara/fluxcp-rA/downloads
+* Bug/Suggestion Reports: https://github.com/missxantara/fluxcp-rA/issues
+* Wiki: https://github.com/missxantara/fluxcp-rA/wiki
+* rAthena Thread: http://rathena.org/board/topic/79203-xantaras-fluxcp/
