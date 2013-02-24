@@ -14,7 +14,7 @@ The original/base FluxCP already comes with a lot of features. Here I will only 
 * Paginated Item Shop
 
 **Demo:** http://web.artistic-...r.com/fluxcp-rA
-     Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
+Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
  
 ## Download
 There are three ways to get a copy of this Control Panel. For detailed installation instructions, click here (TBD).
@@ -36,3 +36,11 @@ https://github.com/missxantara/fluxcp-ra/archive/master.zip
 * PHP GD2 for security images
 * (Optional) Enabled Zip extension for exporting guild emblems
 * (Optional) Apache/mod_rewrite for using the "Clean URLs" feature
+
+## Links
+GIT Repository: https://github.com/missxantara/fluxcp-rA
+SVN Repository: http://fluxcp-rA.googlecode.com
+Downloads: https://github.com/missxantara/fluxcp-rA/downloads
+Bug/Suggestion Reports: https://github.com/missxantara/fluxcp-rA/issues
+Wiki: https://github.com/missxantara/fluxcp-rA/wiki
+rAthena Thread: http://rathena.org/board/topic/79203-xantaras-fluxcp/
