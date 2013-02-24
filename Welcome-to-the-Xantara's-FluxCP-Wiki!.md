@@ -1,6 +1,4 @@
-With the creation of rAthena, there became a need to support renewal changes and other features such as the new group system. This is where my Control Panel comes in.
- 
-Xantara's FluxCP is a free and open source control panel to work with rAthena. Forked from FluxCP by Paradox924X and Byteflux at r1121. I will continually merge updates from the original FluxCP.
+With the creation of rAthena, there became a need to support renewal changes and other features such as the new group system. This is where Xantara's Flux Control Panel comes in. It is a free and open source control panel to work with rAthena. Forked from FluxCP by Paradox924X and Byteflux at r1121. I will continually merge updates from the original FluxCP.
 
 ## Features
 The original/base FluxCP already comes with a lot of features. Here I will only highlight those that came after the fork. For a full list, click here (TBD).
