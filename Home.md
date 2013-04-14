@@ -14,21 +14,21 @@ The original/base FluxCP already comes with a lot of features. Here I will only 
 * Paginated Item Shop
 
 **Demo:** http://web.artistic-...r.com/fluxcp-rA
-Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
+> Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
  
 ## Download
 There are three ways to get a copy of this Control Panel. For detailed installation instructions, click here (TBD).
  
 **1. GIT Clone**
-git clone https://github.com/missxantara/fluxcp-ra.git
+``git clone https://github.com/missxantara/fluxcp-ra.git``
 * For Windows, you can take a look at using TortoiseGit with its friendly user interface.
  
 **2. SVN Checkout**
-svn checkout http://fluxcp-ra.googlecode.com/svn/trunk/
+``svn checkout https://github.com/missxantara/fluxcp-ra/trunk/``
 * For Windows, you can take a look at using TortoiseSVN with its friendly user interface.
  
 **3. ZIP Download**
-https://github.com/missxantara/fluxcp-ra/archive/master.zip
+``https://github.com/missxantara/fluxcp-ra/archive/master.zip``
  
 ## Requirements
 * Apache webserver with PHP 5.2 or greater
@@ -40,7 +40,7 @@ https://github.com/missxantara/fluxcp-ra/archive/master.zip
 ## Links
 * GIT Repository: https://github.com/missxantara/fluxcp-rA
 * SVN Repository: http://fluxcp-rA.googlecode.com
-* Downloads: https://github.com/missxantara/fluxcp-rA/downloads
+* Downloads: http://missxantara.github.io/fluxcp-ra
 * Bug/Suggestion Reports: https://github.com/missxantara/fluxcp-rA/issues
 * Wiki: https://github.com/missxantara/fluxcp-rA/wiki
 * rAthena Thread: http://rathena.org/board/topic/79203-xantaras-fluxcp/
