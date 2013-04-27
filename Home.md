@@ -16,9 +16,16 @@ The original/base FluxCP already comes with a lot of features. Here I will only 
 **Demo:** http://web.artistic-...r.com/fluxcp-rA
 > Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
  
+## Requirements
+* Apache webserver with PHP 5.2 or greater
+* PDO extension with MySQL support (http://www.php.net/pdo)
+* PHP GD2 for security images
+* (Optional) Enabled Zip extension for exporting guild emblems
+* (Optional) Apache/mod_rewrite for using the "Clean URLs" feature
+
 ## Download
 There are three ways to get a copy of this Control Panel. For detailed installation instructions, click here (TBD).
- 
+
 **1. GIT Clone**
 ``git clone https://github.com/missxantara/fluxcp-ra.git``
 * For Windows, you can take a look at using TortoiseGit with its friendly user interface.
@@ -29,18 +36,23 @@ There are three ways to get a copy of this Control Panel. For detailed installat
  
 **3. ZIP Download**
 ``https://github.com/missxantara/fluxcp-ra/archive/master.zip``
- 
-## Requirements
-* Apache webserver with PHP 5.2 or greater
-* PDO extension with MySQL support (http://www.php.net/pdo)
-* PHP GD2 for security images
-* (Optional) Enabled Zip extension for exporting guild emblems
-* (Optional) Apache/mod_rewrite for using the "Clean URLs" feature
+
+## Extra Downloads
+Extract to the root folder of your FluxCP system
+
+**Monster Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Monsters_Eclage_14.2.zip
+* Updated details: Mob ID #2380 of Eclage (Episode 14.2)
+* Credits: Brynner
+
+**Item Icon Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Item_Icons_2012-04-08.zip
+* Updated details: April 8, 2013
+* Credits: Latheesan's Extractor
+
+**Item Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Item_Images_2012-04-08.zip
+* Updated details: April 8, 2013
+* Credits: Latheesan's Extractor
 
 ## Links
-* GIT Repository: https://github.com/missxantara/fluxcp-rA
-* SVN Repository: http://fluxcp-rA.googlecode.com
-* Downloads: http://missxantara.github.io/fluxcp-ra
 * Bug/Suggestion Reports: https://github.com/missxantara/fluxcp-rA/issues
 * Wiki: https://github.com/missxantara/fluxcp-rA/wiki
 * rAthena Thread: http://rathena.org/board/topic/79203-xantaras-fluxcp/
