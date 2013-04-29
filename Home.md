@@ -12,6 +12,7 @@ The original/base FluxCP already comes with a lot of features. Here I will only 
 * Alchemist Ranking
 * Blacksmith Ranking
 * Paginated Item Shop
+* Monster and Job Class Images
 
 **Demo:** http://web.artistic-...r.com/fluxcp-rA
 > Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
@@ -39,6 +40,10 @@ There are three ways to get a copy of this Control Panel. For detailed installat
 
 ## Extra Downloads
 Extract to the root folder of your FluxCP system
+
+**Monster Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Monsters_Eclage_14.2.zip
+* Updated details: April 28, 2013
+* Credits: Xantara
 
 **Monster Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Monsters_Eclage_14.2.zip
 * Updated details: Mob ID #2380 of Eclage (Episode 14.2)
