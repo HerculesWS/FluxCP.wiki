@@ -41,7 +41,7 @@ There are three ways to get a copy of this Control Panel. For detailed installat
 ## Extra Downloads
 Extract to the root folder of your FluxCP system
 
-**Monster Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Monsters_Eclage_14.2.zip
+**Job Image Files:** http://missxantara.github.io/fluxcp-ra/downloads/FluxCP_Monsters_Eclage_14.2.zip
 * Updated details: April 28, 2013
 * Credits: Xantara
 
