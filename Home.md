@@ -14,7 +14,7 @@ The original/base FluxCP already comes with a lot of features. Here I will only 
 * Paginated Item Shop
 * Monster and Job Class Images
 
-**Demo:** http://web.artistic-...r.com/fluxcp-rA
+**Demo:** http://web.artistic-coder.com/fluxcp-rA/
 > Note: this site is used to test new functionality and custom addons so it may not always be functioning properly
  
 ## Requirements
