@@ -31,6 +31,8 @@ This concludes the **minimal** configuration setup that lets you proceed with Fl
 ### 4. Run FluxCP installer
 Go to your FluxCP address in web browser. Enter your installer password.
 
-Next page outlines the status of all extra database tables required by FluxCP. Click "Install & Update everything" near the top of the page. Installer will create all necessary tables and redirect you to main page of FluxCP.
+Next page outlines the status of all extra database tables required by FluxCP. Click "Install or Update Everything" near the top of the page. Installer will create all necessary tables and redirect you to main page of FluxCP.
 
 Congratulations, your FluxCP is now installed!
+
+You can now proceed to detailed [[configuration|Configuration Guide]].
