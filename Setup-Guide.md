@@ -30,7 +30,9 @@ At this point you need to setup several configuration setting. Edit following fi
 * `ServerName` - name of your server
 * `DbConfig` - setup `Hostname`, `Username`, `Password` and `Database` settings (this is the database and user from step 1)
 * repeat for `LogsDbConfig`
-* in `CharMapServers`, another `ServerName` - usually it will be just the name of your server again; if you have more than one server running (e.g. low-rate and high-rate) read [[Multiple Servers Guide]] before proceeding to next step
+* in `CharMapServers`:
+ * another `ServerName` - usually it will be just the name of your server again; if you have more than one server running (e.g. low-rate and high-rate) read [[Multiple Servers Guide]] before proceeding to next step
+ * `Renewal` - set to `true` if you use RE item & mob databases, or `false` if you use pre-RE ones
 
 This concludes the **minimal** configuration setup that lets you proceed with FluxCP installer. For detailed configuration see [[Configuration Guide]].
 
