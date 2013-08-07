@@ -1,3 +1,7 @@
+This guide covers setting up FluxCP for a single Hercules server. For details on multiple servers setup please refer to [[Multiple Servers Guide]].
+
+***
+
 Setting up FluxCP is a five step process:
 
 ### 0. Make sure you meet [[requirements|Requirements]]
@@ -23,8 +27,10 @@ At this point you need to setup several configuration setting. Edit following fi
 * `InstallerPassword` - installer & updater password, will be required in next step and for future updates; change it now
 
 #### `config/servers.php`
+* `ServerName` - name of your server
 * `DbConfig` - setup `Hostname`, `Username`, `Password` and `Database` settings (this is the database and user from step 1)
 * repeat for `LogsDbConfig`
+* in `CharMapServers`, another `ServerName` - usually it will be just the name of your server again; if you have more than one server running (e.g. low-rate and high-rate) read [[Multiple Servers Guide]] before proceeding to next step
 
 This concludes the **minimal** configuration setup that lets you proceed with FluxCP installer. For detailed configuration see [[Configuration Guide]].
 
